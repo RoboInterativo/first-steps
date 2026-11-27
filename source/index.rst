@@ -27,7 +27,7 @@
    mysql/__index
    dataanalyst/__index
    pythondb/__index
-   devops/__index
+   cloud/__index
    python/__index
    net/__index
    documentation/__index
