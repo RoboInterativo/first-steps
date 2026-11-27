@@ -22,11 +22,9 @@
    Home <self>
    db
    sqlite/__index
-   sqlite-advanced/__index
    mssql/__index
    mysql/__index
    dataanalyst/__index
-   pythondb/__index
    cloud/__index
    python/__index
    net/__index

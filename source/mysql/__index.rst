@@ -1,4 +1,4 @@
-MYSQL Server
+MYSQL Server. Первые шаги.
 ======================
 
 .. toctree::
@@ -15,4 +15,3 @@ MYSQL Server
 
 
    basic/__index
-  

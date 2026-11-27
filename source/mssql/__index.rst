@@ -1,4 +1,4 @@
-Microsoft SQL Server
+Microsoft SQL Server. Первые шаги.
 ======================
 
 .. toctree::

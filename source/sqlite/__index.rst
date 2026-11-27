@@ -1,4 +1,4 @@
-SQLITE 
+SQLITE. Первые шаги.
 =======
 
 .. toctree::

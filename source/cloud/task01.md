@@ -1,7 +1,7 @@
 
-## Задание 1. Compute. S3
+### Урок 1. Compute. S3
 
-### Перед началом работы
+#### Перед началом работы
 
 Чтобы начать работать в Yandex Cloud:
 
@@ -10,7 +10,7 @@
 1. Если у вас еще нет каталога, [создайте его](https://yandex.cloud/ru/docs/resource-manager/operations/folder/create).
 1. Если у вас еще нет пары SSH-ключей, [создайте их](https://yandex.cloud/ru/docs/compute/operations/vm-connect/ssh#creating-ssh-keys).
 
-### Создание ВМ
+#### Создание ВМ
 
 1. В [консоли управления](https://console.yandex.cloud) выберите каталог[^Каталог], в котором будет создана ВМ.
 1. [Перейдите](https://console.yandex.cloud/link/compute) в сервис **Compute Cloud**.
@@ -67,7 +67,7 @@
 
 1. Активируйте резервное копирование(Если это не тестовая ВМ)[^Рис6]:
 
-### Создание Объектного хранилища(s3)
+#### Создание Объектного хранилища(s3)
 Выбираем создать бакет
 ![Рисунок 7](images/fig07.png)
 Выбираем такие настройки
@@ -84,7 +84,7 @@
 
 ![Рисунок 11](images/fig10.png)
 
-### Натройка ВМ awscli
+#### Натройка ВМ awscli
 Установка клиента
 
 ```bash
@@ -115,7 +115,7 @@ aws --profile yc-storage   --endpoint-url https://storage.yandexcloud.net   s3 l
 
 
 
-### Практическое задание
+#### Практическое задание
 
 1. В Консоли управления создайте виртуальную машину с параметрами:
    * ОС: Ubuntu 22.04.
@@ -141,7 +141,7 @@ aws --profile yc-storage   --endpoint-url https://storage.yandexcloud.net   s3 l
   Какие команды использовали?
   Были ли сложности?
 
-### Ссылки
+#### Ссылки
 
 [^Рис1]: ![Рисунок 1](images/fig01.png)
 [^Рис2]: ![Рисунок 2](images/fig02.png)

@@ -1,4 +1,4 @@
-Анализ данных
+Анализ данных. Первые шаги.
 =======
 
 .. toctree::
@@ -18,7 +18,7 @@
    theory.md
    theory2.md
    math.md
-   bussiness.md  
+   bussiness.md
    datalense.md
    quest.md
    quest2.md
