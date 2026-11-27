@@ -13,6 +13,7 @@
 #### Создание ВМ
 
 1
+2
 
 1. В [консоли управления](https://console.yandex.cloud) выберите каталог[^Каталог], в котором будет создана ВМ.
 1. [Перейдите](https://console.yandex.cloud/link/compute) в сервис **Compute Cloud**.
