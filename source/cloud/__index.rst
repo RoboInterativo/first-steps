@@ -16,4 +16,5 @@
    intro.md
    task01.md
    task02.md
+   task04.md
    faq.md
