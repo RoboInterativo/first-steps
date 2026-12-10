@@ -16,3 +16,4 @@
    task001.md
    task002.md
    task003.md
+   task004.md
